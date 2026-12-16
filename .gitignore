@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Editory a IDE
+.vscode/
+.idea/
+*.swp
+
+# Prostredie a tajomstvá
+.env
+.env.*
+!.env.example
+
+# Závislosti a buildy
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+
+# Logy
+*.log
+
+# Claude Code – lokálne nastavenia
+.claude/settings.local.json
